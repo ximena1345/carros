@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteCars - Autos de Lujo</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #0e0e0e;
+            color: white;
+        }
+
+        header {
+            background-color: #111;
+            padding: 25px;
+            text-align: center;
+            border-bottom: 2px solid #e62222;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: #1a1a1a;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #e62222;
+            text-decoration: none;
+            margin: 0 18px;
+            font-size: 17px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            height: 420px;
+            background-image: url("https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-shadow: 2px 2px 5px black;
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 32px;
+            color: #e62222;
+        }
+
+        .car-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .car-card {
+            width: 300px;
+            background-color: #1a1a1a;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 12px rgba(230, 34, 34, 0.3);
+            transition: .3s;
+        }
+
+        .car-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(230, 34, 34, 0.6);
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .car-card .info {
+            padding: 15px;
+        }
+
+        .car-card .info h3 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .car-card .info p {
+            margin-top: 10px;
+            color: #cccccc;
+        }
+
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>EliteCars</h1>
+        <p>Autos Premium & Ediciones Especiales</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Catálogo</a>
+        <a href="#">Financiamiento</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <div class="hero">
+        Elige Tu Auto Ideal
+    </div>
+
+    <div class="container">
+        <h2>Autos en Exhibición</h2>
+
+        <div class="car-list">
+
+            <div class="car-card">
+                <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg" alt="Auto de lujo">
+                <div class="info">
+                    <h3>Black Phantom</h3>
+                    <p>Edición limitada, interiores en cuero premium y motor V8.</p>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg" alt="SUV">
+                <div class="info">
+                    <h3>Shadow SUV</h3>
+                    <p>Elegancia, espacio y rendimiento superior.</p>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg" alt="Deportivo">
+                <div class="info">
+                    <h3>Red Fury 2024</h3>
+                    <p>Potencia extrema y aerodinámica avanzada.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        EliteCars © 2025 • Inspirando el lujo automotriz
+    </footer>
+
+</body>
+</html>
